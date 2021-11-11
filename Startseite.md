@@ -1,1 +1,0 @@
-Hier bekommst du Hilfe bei der Installation sowie Nutzung der Serverstatus Seite.
