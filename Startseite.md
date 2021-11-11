@@ -1,1 +1,0 @@
-Willkommen in der Wiki, hier findest du Hilfe zu der Installation und Nutzung der Funktionen.
