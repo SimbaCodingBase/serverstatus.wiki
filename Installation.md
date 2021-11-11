@@ -9,3 +9,6 @@ Stelle, unter Hosting Einstellungen, das Stammverzeichnis auf deinedomain/public
 
 ## Einstellungsdatei
 Passe die .env an und ersetze die nötigen Daten durch deine eigenen
+
+## Login
+Einen Login kannst du unter /register anlegen.
